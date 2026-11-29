@@ -30,9 +30,21 @@
   weight = 21
 
 [[main]]
-  name = "Vulnhub"
-  pageRef = "vulnhub"
-  weight = 30
+  name = "Security"
+  pageRef = "Security"
+  weight = 20
+
+[[main]]
+  name = "Offensive"
+  parent = "Security"
+  pageRef = "Security/Offensive"
+  weight = 21
+
+[[main]]
+  name = "Defensive"
+  parent = "Security"
+  pageRef = "Security/Defensive"
+  weight = 21
 
 [[main]]
   name = "Giới thiệu"

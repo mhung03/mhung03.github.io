@@ -17,7 +17,7 @@ enableStructuredBreadcrumbs = false
 
 replyByEmail = false
 
-mainSections = ["firewall", "network", "vulnhub"]
+mainSections = ["firewall", "network", "security"]
 # robots = ""
 
 disableImageOptimization = false
