@@ -31,19 +31,19 @@
 
 [[main]]
   name = "Security"
-  pageRef = "Security"
+  pageRef = "security"
   weight = 20
 
 [[main]]
   name = "Offensive"
   parent = "Security"
-  pageRef = "Security/Offensive"
+  pageRef = "security/Offensive"
   weight = 21
 
 [[main]]
   name = "Defensive"
   parent = "Security"
-  pageRef = "Security/Defensive"
+  pageRef = "security/Defensive"
   weight = 21
 
 [[main]]
