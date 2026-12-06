@@ -59,6 +59,6 @@ Tiếp theo chọn Confirm and Backup Config để bắt đầu quá trình upda
 ![alt text](images/image-6.png)
 
 Đợi một lúc sau khi Firewall online chọn System => Firmware Registration để kiểm tra phiên bản Firmware mới
-![alt text](images/image-7.png)
+![alt text](images/image-7.png)ê
 
 Quá trình update Firmware lên phiên bản mới hoàn tất.

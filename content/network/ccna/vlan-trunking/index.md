@@ -12,6 +12,8 @@ categories: ["Network"]
 ## Khái niệm
 
 **VLAN** chia một switch thành nhiều mạng broadcast riêng. **Trunk** là đường nối mang nhiều VLAN giữa hai switch, gắn thẻ 802.1Q.
+![](images/image-20261205T172805.webp)
+
 
 ## Cấu hình
 
