@@ -1,5 +1,5 @@
 ---
-title: "Set up cơ bản cho firewall Palo Alto truy cập Internet."
+title: "Lab01: Set up cơ bản cho firewall Palo Alto truy cập Internet."
 date: 2026-11-08
 draft: false
 description: "Zone, rule và thứ tự khớp rule trong PAN-OS (bài mẫu)."

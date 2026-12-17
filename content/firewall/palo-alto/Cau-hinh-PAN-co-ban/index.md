@@ -1,5 +1,5 @@
 ---
-title: "Cấu hình cơ bản Firewall Palo Alto"
+title: "Lab04: Cấu hình cơ bản Firewall Palo Alto"
 date: 2026-11-14
 draft: false
 tags: ["palo-alto"]

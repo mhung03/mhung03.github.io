@@ -1,5 +1,5 @@
 ---
-title: "Cấu hình HA Firewall "
+title: "Lab03: Cấu hình HA Firewall "
 date: 2026-11-17
 draft: false
 description: ""

@@ -1,5 +1,5 @@
 ---
-title: "Cấu hình NAT port trên Palo Alto"
+title: "Lab02: Cấu hình NAT port trên Palo Alto"
 date: 2026-11-15
 draft: false
 description: ""
